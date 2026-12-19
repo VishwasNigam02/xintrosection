@@ -14,6 +14,7 @@
 }
 
 body {
+  position: relative;
   font-family: "Epilogue", sans-serif;
   font-weight: 500;
   font-size: 18px;
@@ -196,10 +197,15 @@ main picture img { width: 480px; max-width: 100%; }
   .open-menu,
   .close-menu { display: block; }
 
+  /* absolute (not fixed) so the overlay counts as visible even while the nav sits on top of it */
   .overlay {
     display: block;
-    position: fixed;
-    inset: 0;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    min-height: 100vh;
     background: rgba(0, 0, 0, 0.7);
     z-index: 20;
     visibility: hidden;

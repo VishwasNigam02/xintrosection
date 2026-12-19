@@ -32,6 +32,7 @@ overlay.addEventListener("click", () => setMenu(false));
 function setDropdown(dropdown, open) {
   dropdown.classList.toggle("open", open);
   const button = dropdown.querySelector(".nav-link");
+  button.classList.toggle("link-open", open);
   button.setAttribute("aria-expanded", String(open));
   button.querySelector(".arrow").src = open ? ARROW_UP : ARROW_DOWN;
 }
