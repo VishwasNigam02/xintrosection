@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>XIntroSection</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <header>
+    <img class="logo" src="./assets/images/logo.svg" alt="snap's logo" />
+
+    <img class="open-menu" src="./assets/images/icon-menu.svg" alt="Open menu" role="button" tabindex="0" />
+
+    <div class="overlay"></div>
+
+    <nav>
+      <img class="close-menu" src="./assets/images/icon-close-menu.svg" alt="Close menu" role="button" tabindex="0" />
+
+      <ul class="nav-links">
+        <li class="dropdown">
+          <button class="nav-link" aria-expanded="false">
+            Features <img class="arrow" src="./assets/images/icon-arrow-down.svg" alt="" />
+          </button>
+          <ul class="dropdown-list dropdown-list--features">
+            <li class="dropdown-link"><a href="#" aria-label="todo-list"><img src="./assets/images/icon-todo.svg" alt="" />Todo List</a></li>
+            <li class="dropdown-link"><a href="#"><img src="./assets/images/icon-calendar.svg" alt="" />Calendar</a></li>
+            <li class="dropdown-link"><a href="#"><img src="./assets/images/icon-reminders.svg" alt="" />Reminders</a></li>
+            <li class="dropdown-link"><a href="#"><img src="./assets/images/icon-planning.svg" alt="" />Planning</a></li>
+          </ul>
+        </li>
+        <li class="dropdown">
+          <button class="nav-link" aria-expanded="false">
+            Company <img class="arrow" src="./assets/images/icon-arrow-down.svg" alt="" />
+          </button>
+          <ul class="dropdown-list">
+            <li class="dropdown-link"><a href="#">History</a></li>
+            <li class="dropdown-link"><a href="#">Our Team</a></li>
+            <li class="dropdown-link"><a href="#">Blog</a></li>
+          </ul>
+        </li>
+        <li><a href="#" class="nav-link">Careers</a></li>
+        <li><a href="#" class="nav-link">About</a></li>
+      </ul>
+
+      <div class="registration">
+        <button class="login">Login</button>
+        <button class="register">Register</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <picture>
+      <source media="(min-width: 769px)" srcset="./assets/images/image-hero-desktop.png" />
+      <img src="./assets/images/image-hero-mobile.png" alt="Person working on a laptop" />
+    </picture>
+
+    <div class="text-content">
+      <h1>Make remote work</h1>
+      <p>Get your team in sync, no matter your location. Streamline processes, create team rituals, and watch productivity soar.</p>
+      <button class="learn-more">Learn More</button>
+
+      <div class="clients">
+        <img src="./assets/images/client-databiz.svg" alt="databiz" />
+        <img src="./assets/images/client-audiophile.svg" alt="audiophile" />
+        <img src="./assets/images/client-meet.svg" alt="meet" />
+        <img src="./assets/images/client-maker.svg" alt="maker" />
+      </div>
+    </div>
+  </main>
+
+  <footer class="attribution">
+    Challenge by <a href="https://crio.do" target="_blank">Crio.do</a>. Coded by <a href="#">Vishwas</a>.
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>
